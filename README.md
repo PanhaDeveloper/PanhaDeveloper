@@ -3,7 +3,7 @@
   <img alt="Kol Panha, Software Developer" src="./profile-cover-wide.png">
 </picture>
 
-I’m a software developer based in **Phnom Penh, Cambodia**. Over the past 2+ years, I’ve worked with clients to turn business requirements into web applications, from designing databases and APIs through to deployment and support.
+I’m **Kol Panha**, a software developer based in **Phnom Penh, Cambodia**. I have 2+ years of experience building web applications, REST APIs, and business systems. I use Laravel, Node.js, and Spring Boot for backend development and React and Vue.js for responsive interfaces. My work spans client requirements, database design, deployment, and ongoing support.
 
 **Available for freelance projects and on-site roles in Phnom Penh.** I take on e-commerce sites, business websites, and custom web applications.
 
