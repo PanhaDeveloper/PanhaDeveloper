@@ -36,6 +36,8 @@ I’m a software developer based in **Phnom Penh, Cambodia**. Over the past 2+ y
 - **Test Center System** — Developed seat limits, waiting lists, and scheduling conflict checks, plus check-in and commission reconciliation.
 - **University Management System** — Built student leave approval, homework grading with file and voice uploads, and private messaging for lecturers and students.
 
+<a name="work-experience"></a>
+
 ## <img src="./section-experience.png" width="26" height="26" align="absmiddle" alt=""> Work experience
 
 > **Software Developer** · `Mar 2024 – Present`
@@ -47,6 +49,8 @@ I’m a software developer based in **Phnom Penh, Cambodia**. Over the past 2+ y
 > **Web Developer Intern** · `Jan – Mar 2024`
 >
 > Built frontend and backend features, integrated APIs, tested and debugged changes, and helped maintain application databases.
+
+<a name="technical-stack"></a>
 
 ## <img src="./section-stack.png" width="26" height="26" align="absmiddle" alt=""> Technical stack
 
@@ -63,6 +67,8 @@ I’m a software developer based in **Phnom Penh, Cambodia**. Over the past 2+ y
     <tr><td><strong>SEO &amp; analytics</strong></td><td>Google Analytics, Google Search Console, Google Business Profile, Bing Webmaster Tools</td></tr>
   </tbody>
 </table>
+
+<a name="education"></a>
 
 ## <img src="./section-education.png" width="26" height="26" align="absmiddle" alt=""> Education
 
