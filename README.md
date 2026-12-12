@@ -1,4 +1,7 @@
-![Kol Panha, Software Developer](./profile-cover.png)
+<picture>
+  <source media="(prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/PanhaDeveloper/PanhaDeveloper/main/profile-cover-motion.gif" type="image/gif">
+  <img alt="Kol Panha, Software Developer" src="./profile-cover.png" width="1200" height="278">
+</picture>
 
 I’m a software developer based in **Phnom Penh, Cambodia**. Over the past 2+ years, I’ve worked with clients to turn business requirements into web applications, from designing databases and APIs through to deployment and support.
 
