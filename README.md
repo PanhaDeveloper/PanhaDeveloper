@@ -1,5 +1,5 @@
 <picture>
-  <source media="(prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/PanhaDeveloper/PanhaDeveloper/main/profile-cover-motion.gif?v=2" type="image/gif">
+  <source media="(prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/PanhaDeveloper/PanhaDeveloper/8fdd960a8ed4b30e150be0077684cf4b2306e159/profile-cover-motion.gif" type="image/gif">
   <img alt="Kol Panha, Software Developer" src="./profile-cover.png" width="680">
 </picture>
 
