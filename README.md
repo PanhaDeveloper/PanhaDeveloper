@@ -28,16 +28,13 @@ I’m a software developer based in **Phnom Penh, Cambodia**. Over the past 2+ y
   </tbody>
 </table>
 
-<details>
-<summary><strong>View five more projects</strong></summary>
+### Additional projects
 
 - **Learning Management System** — Built course content, lesson-plan approvals, grading and results workflows, and real-time teacher and student chat.
 - **Website Development** — Built responsive sites, content admin tools, and appointment requests. Improved site performance, accessibility, and technical SEO.
 - **Registration Application System** — Built admissions forms with saved drafts, document uploads, versioned resubmissions, and fee and offer-letter verification.
 - **Test Center System** — Developed seat limits, waiting lists, and scheduling conflict checks, plus check-in and commission reconciliation.
 - **University Management System** — Built student leave approval, homework grading with file and voice uploads, and private messaging for lecturers and students.
-
-</details>
 
 ## Work experience
 
@@ -66,14 +63,9 @@ Built frontend and backend features, integrated APIs, tested and debugged change
 **Databases**  
 `PostgreSQL` `MySQL` · Schema design and query optimization
 
-<details>
-<summary><strong>Deployment, integrations, and SEO tools</strong></summary>
-
 - **Deployment** — Git, GitHub, GitLab, GitHub Actions, CI/CD, Ubuntu, Nginx, cPanel, Namecheap, Cloudflare, DigitalOcean
 - **Architecture and integrations** — OOP, MVC, SDLC, WebSocket, Firebase, Postman, basic microservices
 - **SEO and analytics** — Google Analytics, Google Search Console, Google Business Profile, Bing Webmaster Tools
-
-</details>
 
 ## Education
 
