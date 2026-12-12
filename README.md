@@ -11,17 +11,25 @@ I’m a software developer based in **Phnom Penh, Cambodia**. Over the past 2+ y
 
 ## Selected work
 
-**Document Tracking System**  
-I built a document submission and approval system for multiple branches, including configurable approval routes, role-based permissions, audit trails, and Telegram reminders. Staff can generate document-processing reports directly in the system.
-
-**Membership Management System**  
-I built the applicant portal and APIs for assessments, enrollment, and member profiles. I also implemented document approvals, fee processing, and invoice and receipt generation.
-
-**Logistics Management System**  
-I developed import and export booking, vehicle and driver assignment, and multi-stop route planning. Staff can review and confirm load details and print delivery notes from the plan.
+<table width="100%">
+  <tbody>
+    <tr>
+      <td align="center" valign="middle"><img src="./project-document.png" width="80" height="63" alt=""></td>
+      <td valign="middle"><strong>Document Tracking System</strong><br>Built cross-branch submission and approval workflows with role-based permissions, audit trails, Telegram reminders, and document-processing reports.</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle"><img src="./project-membership.png" width="80" height="63" alt=""></td>
+      <td valign="middle"><strong>Membership Management System</strong><br>Built the applicant portal and APIs for assessments, enrollment, and member profiles. Added document approvals, fee processing, invoices, and receipts.</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle"><img src="./project-logistics.png" width="80" height="63" alt=""></td>
+      <td valign="middle"><strong>Logistics Management System</strong><br>Built import and export booking, vehicle and driver assignment, and multi-stop route planning, with load confirmation and printable delivery notes.</td>
+    </tr>
+  </tbody>
+</table>
 
 <details>
-<summary>Explore five more projects</summary>
+<summary><strong>View five more projects</strong></summary>
 
 - **Learning Management System** — Built course content, lesson-plan approvals, grading and results workflows, and real-time teacher and student chat.
 - **Website Development** — Built responsive sites, content admin tools, and appointment requests. Improved site performance, accessibility, and technical SEO.
@@ -33,23 +41,46 @@ I developed import and export booking, vehicle and driver assignment, and multi-
 
 ## Work experience
 
-**Software Developer** · Mar 2024 to present  
-Gather requirements from public- and private-sector clients. Build responsive interfaces, REST APIs, and billing workflows. Test and deploy with the team, then maintain and support applications after launch. Improve technical and local SEO and monitor Core Web Vitals.
+### Software Developer
 
-**Web Developer Intern** · Jan to Mar 2024  
+*Mar 2024 to present*
+
+- **Requirements and development** — Work with public- and private-sector clients to define requirements and build responsive interfaces, REST APIs, and billing workflows.
+- **Delivery and support** — Test and deploy with the team, then maintain and support applications after launch.
+- **Search and performance** — Improve technical and local SEO and monitor Core Web Vitals.
+
+### Web Developer Intern
+
+*Jan to Mar 2024*
+
 Built frontend and backend features, integrated APIs, tested and debugged changes, and helped maintain application databases.
 
 ## Technical stack
 
-- **Frontend** — JavaScript, React, Vue.js, HTML5, CSS3, Bootstrap, Tailwind CSS
-- **Backend** — Laravel, PHP, Node.js, Express.js, Spring Boot, REST APIs
-- **Databases** — PostgreSQL, MySQL, schema design, query optimization
+**Frontend**  
+`JavaScript` `React` `Vue.js` `HTML5` `CSS3` `Bootstrap` `Tailwind CSS`
+
+**Backend**  
+`Laravel` `PHP` `Node.js` `Express.js` `Spring Boot` `REST APIs`
+
+**Databases**  
+`PostgreSQL` `MySQL` · Schema design and query optimization
+
+<details>
+<summary><strong>Deployment, integrations, and SEO tools</strong></summary>
+
 - **Deployment** — Git, GitHub, GitLab, GitHub Actions, CI/CD, Ubuntu, Nginx, cPanel, Namecheap, Cloudflare, DigitalOcean
 - **Architecture and integrations** — OOP, MVC, SDLC, WebSocket, Firebase, Postman, basic microservices
 - **SEO and analytics** — Google Analytics, Google Search Console, Google Business Profile, Bing Webmaster Tools
 
+</details>
+
 ## Education
 
-**BELTEI International University** — Bachelor’s degree in Software Engineering, 2023–2026 (completed)  
-**Intensive course** — English and computer skills, 2023–2024  
-**Languages** — Khmer and English
+**BELTEI International University**  
+Bachelor’s degree in Software Engineering · 2023–2026 · Completed
+
+**Intensive course**  
+English and computer skills · 2023–2024
+
+**Languages** · Khmer and English
