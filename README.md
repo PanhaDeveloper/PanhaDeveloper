@@ -14,15 +14,15 @@ I’m a software developer based in **Phnom Penh, Cambodia**. Over the past 2+ y
 <table width="100%">
   <tbody>
     <tr>
-      <td align="center" valign="middle"><img src="./project-document.png" width="80" height="63" alt=""></td>
+      <td width="100" align="center" valign="middle"><img src="./project-document.png" width="80" height="63" alt=""></td>
       <td valign="middle"><strong>Document Tracking System</strong><br>Built cross-branch submission and approval workflows with role-based permissions, audit trails, Telegram reminders, and document-processing reports.</td>
     </tr>
     <tr>
-      <td align="center" valign="middle"><img src="./project-membership.png" width="80" height="63" alt=""></td>
+      <td width="100" align="center" valign="middle"><img src="./project-membership.png" width="80" height="63" alt=""></td>
       <td valign="middle"><strong>Membership Management System</strong><br>Built the applicant portal and APIs for assessments, enrollment, and member profiles. Added document approvals, fee processing, invoices, and receipts.</td>
     </tr>
     <tr>
-      <td align="center" valign="middle"><img src="./project-logistics.png" width="80" height="63" alt=""></td>
+      <td width="100" align="center" valign="middle"><img src="./project-logistics.png" width="80" height="63" alt=""></td>
       <td valign="middle"><strong>Logistics Management System</strong><br>Built import and export booking, vehicle and driver assignment, and multi-stop route planning, with load confirmation and printable delivery notes.</td>
     </tr>
   </tbody>
