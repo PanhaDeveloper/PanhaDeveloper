@@ -1,74 +1,55 @@
-<p align="center"><img src="./kol-panha-logo.png" width="48" height="48" alt=""></p>
+![Kol Panha, Software Developer](./profile-cover.png)
 
-<h1 align="center">Kol Panha</h1>
+I’m a software developer based in **Phnom Penh, Cambodia**. Over the past 2+ years, I’ve worked with clients to turn business requirements into web applications, from designing databases and APIs through to deployment and support.
 
-<p align="center"><strong>Software Developer</strong> · Phnom Penh, Cambodia</p>
+**Available for freelance projects and on-site roles in Phnom Penh.** I take on e-commerce sites, business websites, and custom web applications.
 
-<p align="center"><strong><a href="https://t.me/panhakol">Telegram</a> · <a href="https://www.linkedin.com/in/kol-panha-07b4172b9/">LinkedIn</a> · <a href="https://panhakol.com/">Portfolio</a></strong></p>
+<p>
+  <a href="https://t.me/panhakol"><img src="./contact-telegram.png" width="112" height="34" alt="Contact me on Telegram"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/kol-panha-07b4172b9/"><img src="./contact-linkedin.png" width="112" height="34" alt="Connect with me on LinkedIn"></a>
+</p>
 
-> **Available for freelance projects and on-site development roles in Phnom Penh.** I build business websites, e-commerce sites, and custom web applications.
+## Selected work
 
-I have 2+ years of experience delivering web applications and business systems. I work with clients to understand their requirements, design databases and REST APIs, build responsive interfaces, and support releases after launch.
+**Document Tracking System**  
+I built a document submission and approval system for multiple branches, including configurable approval routes, role-based permissions, audit trails, and Telegram reminders. Staff can generate document-processing reports directly in the system.
 
-[Selected projects](#selected-projects) · [Work experience](#work-experience) · [Technical skills](#technical-skills) · [Education](#education)
+**Membership Management System**  
+I built the applicant portal and APIs for assessments, enrollment, and member profiles. I also implemented document approvals, fee processing, and invoice and receipt generation.
 
-## Selected projects
-
-### Document Tracking System
-
-Built submission, review, and approval workflows across branches. Added configurable approval routes, role-based permissions, audit trails, reporting, and Telegram notifications.
-
-### Membership Management System
-
-Built an applicant portal and APIs for assessments, enrollment, and member profiles. Implemented document approvals, fee processing, invoices, and receipts.
-
-### Logistics Management System
-
-Developed import and export bookings, vehicle and driver assignments, and multi-stop load planning. Added printable delivery notes and a staff confirmation workflow.
+**Logistics Management System**  
+I developed import and export booking, vehicle and driver assignment, and multi-stop route planning. Staff can review and confirm load details and print delivery notes from the plan.
 
 <details>
-<summary><strong>View five more projects</strong></summary>
+<summary>Explore five more projects</summary>
 
-- **Learning Management System** — Built course content, lesson-plan approvals, and assessment workflows from student submission through grading and release of results. Added real-time teacher and student chat.
-- **Website Development** — Built responsive business websites and admin tools for managing content, services, and staff profiles. Added appointment requests and improved performance, accessibility, and technical SEO.
-- **Registration Application System** — Built multi-step admissions with saved drafts and document uploads. Added versioned resubmissions, fee verification, and offer-letter approval tied to enrollment eligibility.
-- **Test Center System** — Developed exam scheduling with seat limits, waiting lists, and booking conflict checks. Added exam-day check-in and commission reconciliation.
-- **University Management System** — Built student leave approval and homework workflows with quizzes, file and voice uploads, and grading. Added private messaging between students and lecturers.
+- **Learning Management System** — Built course content, lesson-plan approvals, grading and results workflows, and real-time teacher and student chat.
+- **Website Development** — Built responsive sites, content admin tools, and appointment requests. Improved site performance, accessibility, and technical SEO.
+- **Registration Application System** — Built admissions forms with saved drafts, document uploads, versioned resubmissions, and fee and offer-letter verification.
+- **Test Center System** — Developed seat limits, waiting lists, and scheduling conflict checks, plus check-in and commission reconciliation.
+- **University Management System** — Built student leave approval, homework grading with file and voice uploads, and private messaging for lecturers and students.
 
 </details>
 
 ## Work experience
 
-### Software Developer
+**Software Developer** · Mar 2024 to present  
+Gather requirements from public- and private-sector clients. Build responsive interfaces, REST APIs, and billing workflows. Test and deploy with the team, then maintain and support applications after launch. Improve technical and local SEO and monitor Core Web Vitals.
 
-**Mar 2024 to present**
+**Web Developer Intern** · Jan to Mar 2024  
+Built frontend and backend features, integrated APIs, tested and debugged changes, and helped maintain application databases.
 
-- Gather requirements from public- and private-sector clients and turn their workflows into system designs and features.
-- Design database schemas and develop responsive interfaces, REST APIs, and integrations.
-- Build billing workflows that generate invoices, record payments, and issue receipts.
-- Test and deploy releases with the team, then support clients with fixes, maintenance, and feature updates.
-- Improve technical and local SEO, monitor Core Web Vitals, and use Google Business Profile, Google Analytics, Google Search Console, and Bing Webmaster Tools.
-
-### Web Developer Intern
-
-**Jan to Mar 2024**
-
-Developed frontend and backend features, integrated APIs, tested application changes, debugged issues, and helped maintain databases.
-
-## Technical skills
+## Technical stack
 
 - **Frontend** — JavaScript, React, Vue.js, HTML5, CSS3, Bootstrap, Tailwind CSS
 - **Backend** — Laravel, PHP, Node.js, Express.js, Spring Boot, REST APIs
 - **Databases** — PostgreSQL, MySQL, schema design, query optimization
-- **Deployment and tooling** — Git, GitHub, GitLab, GitHub Actions, CI/CD, Ubuntu, Nginx, cPanel, Namecheap, Cloudflare, DigitalOcean
+- **Deployment** — Git, GitHub, GitLab, GitHub Actions, CI/CD, Ubuntu, Nginx, cPanel, Namecheap, Cloudflare, DigitalOcean
 - **Architecture and integrations** — OOP, MVC, SDLC, WebSocket, Firebase, Postman, basic microservices
+- **SEO and analytics** — Google Analytics, Google Search Console, Google Business Profile, Bing Webmaster Tools
 
 ## Education
 
-**BELTEI International University**  
-Bachelor’s degree in Software Engineering, 2023–2026 (completed)
-
-**Intensive course**  
-English and computer skills, 2023–2024
-
+**BELTEI International University** — Bachelor’s degree in Software Engineering, 2023–2026 (completed)  
+**Intensive course** — English and computer skills, 2023–2024  
 **Languages** — Khmer and English
