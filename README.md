@@ -36,43 +36,40 @@ I’m a software developer based in **Phnom Penh, Cambodia**. Over the past 2+ y
 - **Test Center System** — Developed seat limits, waiting lists, and scheduling conflict checks, plus check-in and commission reconciliation.
 - **University Management System** — Built student leave approval, homework grading with file and voice uploads, and private messaging for lecturers and students.
 
-## Work experience
+## <img src="./section-experience.png" width="26" height="26" align="absmiddle" alt=""> Work experience
 
-### Software Developer
+> **Software Developer** · `Mar 2024 – Present`
+>
+> - Gather requirements from public- and private-sector clients and build responsive interfaces, REST APIs, and billing workflows.
+> - Test and deploy releases with the team, then maintain and support applications after launch.
+> - Improve technical and local SEO and monitor Core Web Vitals.
 
-*Mar 2024 to present*
+> **Web Developer Intern** · `Jan – Mar 2024`
+>
+> Built frontend and backend features, integrated APIs, tested and debugged changes, and helped maintain application databases.
 
-- **Requirements and development** — Work with public- and private-sector clients to define requirements and build responsive interfaces, REST APIs, and billing workflows.
-- **Delivery and support** — Test and deploy with the team, then maintain and support applications after launch.
-- **Search and performance** — Improve technical and local SEO and monitor Core Web Vitals.
+## <img src="./section-stack.png" width="26" height="26" align="absmiddle" alt=""> Technical stack
 
-### Web Developer Intern
+<table width="100%">
+  <thead>
+    <tr><th scope="col" align="left">Area</th><th scope="col" align="left">Tools and skills</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>Frontend</strong></td><td><code>JavaScript</code> <code>React</code> <code>Vue.js</code> <code>HTML5</code> <code>CSS3</code> <code>Bootstrap</code> <code>Tailwind CSS</code></td></tr>
+    <tr><td><strong>Backend</strong></td><td><code>Laravel</code> <code>PHP</code> <code>Node.js</code> <code>Express.js</code> <code>Spring Boot</code> <code>REST APIs</code></td></tr>
+    <tr><td><strong>Databases</strong></td><td><code>PostgreSQL</code> <code>MySQL</code> · Schema design and query optimization</td></tr>
+    <tr><td><strong>Deployment</strong></td><td>Git, GitHub, GitLab, GitHub Actions, CI/CD, Ubuntu, Nginx, cPanel, Namecheap, Cloudflare, DigitalOcean</td></tr>
+    <tr><td><strong>Integrations</strong></td><td>OOP, MVC, SDLC, WebSocket, Firebase, Postman, basic microservices</td></tr>
+    <tr><td><strong>SEO &amp; analytics</strong></td><td>Google Analytics, Google Search Console, Google Business Profile, Bing Webmaster Tools</td></tr>
+  </tbody>
+</table>
 
-*Jan to Mar 2024*
+## <img src="./section-education.png" width="26" height="26" align="absmiddle" alt=""> Education
 
-Built frontend and backend features, integrated APIs, tested and debugged changes, and helped maintain application databases.
+> **Bachelor’s degree in Software Engineering**  
+> BELTEI International University · `2023–2026` · Completed
 
-## Technical stack
-
-**Frontend**  
-`JavaScript` `React` `Vue.js` `HTML5` `CSS3` `Bootstrap` `Tailwind CSS`
-
-**Backend**  
-`Laravel` `PHP` `Node.js` `Express.js` `Spring Boot` `REST APIs`
-
-**Databases**  
-`PostgreSQL` `MySQL` · Schema design and query optimization
-
-- **Deployment** — Git, GitHub, GitLab, GitHub Actions, CI/CD, Ubuntu, Nginx, cPanel, Namecheap, Cloudflare, DigitalOcean
-- **Architecture and integrations** — OOP, MVC, SDLC, WebSocket, Firebase, Postman, basic microservices
-- **SEO and analytics** — Google Analytics, Google Search Console, Google Business Profile, Bing Webmaster Tools
-
-## Education
-
-**BELTEI International University**  
-Bachelor’s degree in Software Engineering · 2023–2026 · Completed
-
-**Intensive course**  
-English and computer skills · 2023–2024
+> **Intensive course in English and computer skills**  
+> `2023–2024`
 
 **Languages** · Khmer and English
